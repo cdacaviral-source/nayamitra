@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap');
+
+:root {
+  --color-primary: #1a4d2e;
+  --color-primary-dark: #0f3620;
+  --color-accent: #d98324;
+  --color-accent-soft: #f4e0c4;
+  --color-bg: #fdfcf9;
+  --color-surface: #ffffff;
+  --color-text: #1b1b1b;
+  --color-text-muted: #5a5a5a;
+  --color-border: #e6e1d6;
+  --color-danger: #b3261e;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.10);
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --font-latin: 'Poppins', system-ui, sans-serif;
+  --font-devanagari: 'Noto Sans Devanagari', 'Poppins', system-ui, sans-serif;
+}
+
+[data-theme='dark'] {
+  --color-primary: #4caf74;
+  --color-primary-dark: #388e5c;
+  --color-accent: #f2a541;
+  --color-accent-soft: #3a2f1c;
+  --color-bg: #14181a;
+  --color-surface: #1d2224;
+  --color-text: #f2f2f0;
+  --color-text-muted: #b3b3ad;
+  --color-border: #313738;
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.45);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html[lang='hi'] body {
+  font-family: var(--font-devanagari);
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-latin);
+  transition: background 0.2s ease, color 0.2s ease;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  margin: 0;
+}
+
+p {
+  line-height: 1.6;
+  margin: 0;
+}
+
+::selection {
+  background: var(--color-accent-soft);
+  color: var(--color-primary-dark);
+}
